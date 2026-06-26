@@ -1,0 +1,3 @@
+Modèle,Accuracy,F1-Score,Données_entrainement
+Supervisé,1.0,1.0,Fortement labellisées uniquement
+Semi-supervisé,0.9666666666666667,0.967741935483871,Faiblement + Fortement labellisées
