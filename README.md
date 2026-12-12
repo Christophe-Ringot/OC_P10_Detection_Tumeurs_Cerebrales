@@ -161,8 +161,8 @@ Prérequis : Python 3.11. Le dépôt contient les images et les modèles, prévo
 400 Mo.
 
 ```bash
-git clone https://github.com/Christophe-Ringot/oc_p10.git
-cd oc_p10
+git clone https://github.com/Christophe-Ringot/OC_P10_Detection_Tumeurs_Cerebrales.git
+cd OC_P10_Detection_Tumeurs_Cerebrales
 
 python -m venv .venv
 .venv\Scripts\activate          # Linux / macOS : source .venv/bin/activate
